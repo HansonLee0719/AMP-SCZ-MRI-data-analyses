@@ -1,0 +1,1 @@
+# AMP-SCZ-MRI-data-analyses
